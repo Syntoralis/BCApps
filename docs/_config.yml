@@ -1,5 +1,5 @@
 title: Syntoralis BCApps
-description: "Documentation for Syntoralis Business Central apps — FIFO Logistic engine"
+description: "Documentation for Syntoralis Business Central apps — FIFO Logistic engine and Field Monitoring"
 markdown: kramdown
 plugins:
   - jekyll-feed
@@ -10,6 +10,7 @@ baseurl: "/BCApps/"
 lang: fr
 # Microsoft Marketplace offer
 marketplace_url: "https://marketplace.microsoft.com/en-us/product/PUBID.syntoraliseurl1775292660785%7CAID.syntoralis-fifo-logistic%7CPAPPID.11dc3515-69b5-4008-b250-fb7b76a7f281"
+marketplace_url_field_monitoring: "https://marketplace.microsoft.com/en-us/search?terms=Syntoralis%20Field%20Monitoring"
 utm_source: "docs"
 utm_medium: "cta"
 utm_campaign: "fifo-logistic"

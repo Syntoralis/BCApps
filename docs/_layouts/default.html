@@ -17,13 +17,13 @@
     {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
-      "name": "Syntoralis FIFO Logistic",
+      "name": "{{ page.app_name | default: 'Syntoralis FIFO Logistic' }}",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Microsoft Dynamics 365 Business Central",
       "description": "{{ page.description | default: site.description | escape }}",
       "offers": {
         "@type": "Offer",
-        "url": "{{ site.marketplace_url }}",
+        "url": "{{ page.marketplace_url | default: site.marketplace_url }}",
         "priceCurrency": "EUR",
         "availability": "https://schema.org/InStock"
       },

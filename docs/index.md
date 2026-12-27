@@ -8,5 +8,6 @@ alt_url: /index-en.html
 # Accéder à l'aide suivant votre extension :
 
 - [Syntoralis FIFO Logistic](./syntoralis-fifo-logistic)
+- [Syntoralis Field Monitoring](./syntoralis-field-monitoring)
 
 {% include marketplace-link.html label="Essayer / Acheter sur le Microsoft Marketplace" placement="index-fr" %}

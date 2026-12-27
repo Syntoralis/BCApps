@@ -9,5 +9,6 @@ alt_url: /index.html
 # Access the help according to your extension:
 
 - [Syntoralis FIFO Logistic](./syntoralis-fifo-logistic)
+- [Syntoralis Field Monitoring](./syntoralis-field-monitoring)
 
 {% include marketplace-link.html label="Try / Buy on Microsoft Marketplace" placement="index-en" %}
